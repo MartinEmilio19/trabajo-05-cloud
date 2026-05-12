@@ -1,0 +1,51 @@
+body{
+    background-color: aquamarine;
+}
+.presentación1{
+    background-color: aqua;
+    padding: 20px;
+
+}
+.videojuegos1{
+    background-color: crimson;
+    color: black;
+    border: 5px solid black;
+    padding: 30px;
+}
+.videojuegos2{
+    background-color: crimson;
+    color: black;
+    border: 5px solid black;
+    padding: 30px;
+}
+.deporte{
+    background-color: crimson;
+    padding: 30px;
+    color: black;
+    border: 5px solid black;
+}
+.puntaje{
+    background-color: darkgrey;
+    color: black;
+    padding: 10px;
+}
+.registro{
+    background-color: rgb(216, 91, 91);
+    padding: 30px;
+    color: black;
+}
+img{
+    border-radius: 30px;
+}
+table{
+    background-color: darkslateblue;
+    width: 100%;
+    border-collapse: collapse;
+}
+th,td{
+    border: 1px solid black;
+    padding: 5px;
+}
+input{
+    width: 100%;
+}
